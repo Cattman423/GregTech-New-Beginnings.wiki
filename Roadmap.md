@@ -19,4 +19,6 @@
 
 # Potential features
 
+* Bees
+  * Possibly add an Apiary multiblock
 # Other
