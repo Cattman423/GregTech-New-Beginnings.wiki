@@ -1,4 +1,4 @@
-# Welcome to the GregTech-New-Beginnings wiki!
+# Welcome to the GregTech:New Beginnings wiki!
 
 This is where you'll find information about the modpack, as well as planned features that you should expect in the coming months.
 
