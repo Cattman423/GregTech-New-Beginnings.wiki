@@ -1,6 +1,4 @@
-# Roadmap
-
-## Planned Features
+# Planned Features
 
 * Move away from Storage Drawers to Functional Storage
 * Rework Bees to make breeding harder
@@ -19,6 +17,6 @@
   * Quest lore
   * Add a shop using GT credits
 
-## Potential features
+# Potential features
 
-## Other
+# Other
