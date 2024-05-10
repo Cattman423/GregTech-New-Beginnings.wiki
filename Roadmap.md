@@ -23,6 +23,12 @@
   * Create alternators may come back
   * Create: New Age powergen integration?
   * Create: TFMG powergen integration?
+* Point Blank rework
+  * Weapon printer in late Create age
+  * Different weapons require different materials appropriate to the firearm in question
+* Add recipes to Sophisticated Backpack upgrades
+  * Also fix the backpacks not keeping inventory on tier upgrade
+* Gregify the sleeping bag recipes
 
 # Potential features
 * Bees
