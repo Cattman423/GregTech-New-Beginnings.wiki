@@ -1,10 +1,10 @@
 # Planned Features
-
 * Move away from Storage Drawers to Functional Storage
 * Rework Bees to make breeding harder
   * Possibly add an Apiary multiblock
   * Change Bees to use 'tiers' of rarity and difficulty to obtain
   * Change the centrifuge recipes to reflect rarity tiers
+  * Wiki page for the changed features
 * Add Luv+ Content
   * Stargate components crafted at Opv/MAX tier
   * Make higher tier circuits craftable
@@ -16,9 +16,22 @@
   * More quest rewards
   * Quest lore
   * Add a shop using GT credits
+* Greenhouse/hydroponic multiblocks in Ev age
+* Netherite processing line
+* Superconductor rework
+* More power gen options
+  * Create alternators may come back
+  * Create: New Age powergen integration?
+  * Create: TFMG powergen integration?
 
 # Potential features
-
 * Bees
   * Possibly add an Apiary multiblock
+* More power gen options
+  * Create alternators may come back
+  * Create: New Age powergen integration?
+  * Create: TFMG powergen integration?
+
 # Other
+
+# Completed Roadmap Features
