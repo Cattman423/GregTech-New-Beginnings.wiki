@@ -37,6 +37,8 @@
   * Create alternators may come back
   * Create: New Age powergen integration?
   * Create: TFMG powergen integration?
+* PneumaticCraft: Repressurized
+  * Would have to add Compressed Creativity as well.
 
 # Other
 
