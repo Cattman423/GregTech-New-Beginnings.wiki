@@ -1,4 +1,6 @@
 # Planned Features
+
+## These are being committed to and may already be implemented on the dev build
 * Move away from Storage Drawers to Functional Storage
 * Rework Bees to make breeding harder
   * Possibly add an Apiary multiblock
@@ -31,6 +33,8 @@
 * Gregify the sleeping bag recipes
 
 # Potential features
+
+## I am not committing to these items at this time, this is subject to change
 * Bees
   * Possibly add an Apiary multiblock
 * More power gen options
@@ -39,6 +43,8 @@
   * Create: TFMG powergen integration?
 * PneumaticCraft: Repressurized
   * Would have to add Compressed Creativity as well.
+* Nuclearcraft: Neoteric
+* Create: Vintage Improvements
 
 # Other
 
